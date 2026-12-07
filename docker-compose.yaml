@@ -62,7 +62,7 @@ services:
 
   traefik:
     container_name: traefik
-    image: traefik:v3.8.0
+    image: traefik:v3.8.1
     restart: always
     env_file: .env
     command:
